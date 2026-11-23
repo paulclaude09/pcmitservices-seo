@@ -1,21 +1,22 @@
 # Keyword Tracker
 
-| Keyword | Last rank (2026-11-16) | Previous rank (2026-11-09) | Change | Top competitor |
+| Keyword | Last rank (2026-11-23) | Previous rank (2026-11-16) | Change | Top competitor |
 |---------|------------------------|----------------------------|--------|----------------|
-| IT support Moncton | ~#1 (homepage) | ~#2 (homepage) | ↑ | BeckTek |
-| managed IT services Moncton | Not top 5 / Page 2+ | ~#2 | ↓ | NetAdmins |
-| small business IT support New Brunswick | Not ranked | Not ranked | — | NetAdmins |
+| IT support Moncton | ~#2 (homepage) | ~#1 (homepage) | ↓ | BeckTek |
+| managed IT services Moncton | Not top 5 / Page 2+ | Not top 5 / Page 2+ | — | NetAdmins |
+| small business IT support New Brunswick | Not ranked | Not ranked | — | BeckTek |
 | computer repair Moncton | Not ranked | Not ranked | — | digiBandit |
 | Wi-Fi setup Moncton | Not ranked | Not ranked | — | CornerTech Solutions |
-| POS system setup Moncton | Not ranked | Not ranked / Page 2+ | — | digiBandit |
+| POS system setup Moncton | Not ranked | Not ranked | — | digiBandit |
 | virus removal Moncton | Not ranked | Not ranked | — | Unison Digital Systems |
-| IT services Dieppe | Page 2+ (~#5) | Not ranked | ↑ | BeckTek |
-| IT services Riverview | ~#3 (`/it-services-riverview`) | Not ranked | ↑ | BeckTek |
+| IT services Dieppe | Page 2+ (~#4 in snapshots) | Page 2+ (~#5) | — | BeckTek |
+| IT services Riverview | ~#2 (`/it-services-riverview`) | ~#3 | ↑ | BeckTek |
 
 **Branded:** "PCM IT Services Moncton" = #1 (unchanged)
 
 ## Week-over-week summary
 
+- **2026-11-23:** 1 improved, 7 unchanged, 1 declined
 - **2026-11-16:** 2 improved, 6 unchanged, 1 declined
 - **2026-11-09:** 0 improved, 7 unchanged, 2 declined
 - **2026-11-02:** 1 improved, 8 unchanged, 0 declined
@@ -34,9 +35,9 @@
 
 ## Notes
 
-- **Per-page server-side SEO RESOLVED (2026-11-16):** Key URLs have unique title, meta, canonical, and server-rendered H1 in View Source
-- **Sitemap:** HTTP 200, **18 URLs**, utility tools removed; `lastmod` not present
-- **IT support Moncton** recovered **~#1** after unique SEO on `/it-support-moncton` (homepage still ranks #1 for head term)
-- **Managed IT** dropped out of top 5 — prioritize GSC reindex + `/services` meta refresh
-- **Riverview** location page visible ~**#3** for Riverview IT queries
-- Tool pages (`quote-builder`, assessments) still **200/indexable** — noindex still pending
+- **Tool pages noindex (2026-11-23):** All five internal tools (`quote-builder`, onboarding, assessments) verified **`noindex, follow`**
+- **Sitemap:** HTTP 200, **18 URLs**; utility tools excluded; no `lastmod`
+- **`/services` title refresh (2026-11-23):** `Managed IT Services Moncton NB | Flat-Rate Support | PCM`
+- **Riverview location page ~#2** for Riverview IT queries; **IT support Moncton ~#2** (BeckTek #1 in snapshots)
+- **Managed IT** still outside top 5 — GSC reindex + testimonials/street address + FAQ on `/services`
+- Niche service URLs (repair, Wi‑Fi, POS, virus) indexed with unique SEO but not yet top 10 for head terms

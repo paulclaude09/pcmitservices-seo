@@ -1,6 +1,6 @@
 # Local Competitor Notes — Greater Moncton IT
 
-Last updated: 2026-11-16
+Last updated: 2026-11-23
 
 ## Primary competitors (by keyword cluster)
 
@@ -69,7 +69,7 @@ Examples:
 ### Pages competitors have that PCM lacks or under-optimizes
 - [ ] Blog / resources section
 - [x] Dedicated computer repair landing page — **unique server SEO live 2026-11-16**
-- [x] Location pages for Dieppe/Riverview — **unique server SEO live 2026-11-16**; Riverview ~#3 in snapshots
+- [x] Location pages for Dieppe/Riverview — **unique server SEO live 2026-11-16**; Riverview **~#2** (2026-11-23)
 - [ ] Client testimonials section
 - [ ] FAQ schema on service pages
 - [ ] Published pricing or pricing guide content
@@ -78,7 +78,7 @@ Examples:
 ## Gap-closing priorities for PCM
 
 1. **GSC reindex + trust signals** — unique server SEO deployed 2026-11-16; next wins are reviews, street address, and blog vs BeckTek/Southampton
-2. **Managed IT SERP recovery** — NetAdmins/TechCare lead “managed IT services Moncton”; sharpen `/services` title and request indexing
+2. **Managed IT SERP recovery** — NetAdmins/Tower IT/BeckTek lead “managed IT services Moncton”; `/services` title refreshed Nov 23 — **GSC reindex + FAQ/testimonials still needed**
 3. **Blog launch** — BeckTek publishes 2–4 Moncton posts/month; PCM has zero indexed blog content
 4. **Social proof** — Add 2–3 client quotes to homepage; request Google Business reviews
-5. **Computer repair page** — Add to sitemap with unique SEO to compete with JustCallDave
+5. **Computer repair SERP** — Page in sitemap with unique SEO; needs backlinks/internal links + blog content vs digiBandit
