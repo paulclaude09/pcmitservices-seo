@@ -1,6 +1,6 @@
 # Local Competitor Notes — Greater Moncton IT
 
-Last updated: 2026-11-23
+Last updated: 2026-11-30
 
 ## Primary competitors (by keyword cluster)
 
@@ -45,7 +45,7 @@ Last updated: 2026-11-23
 
 | Competitor | URL | Strengths |
 |------------|-----|-----------|
-| **Unison Digital Systems** | unisondigitalsystems.com | Dedicated virus removal page; Moncton local |
+| **Unison Digital Systems** | unisondigitalsystems.com | Dedicated virus removal page; Moncton local; PCM **~#4** on “virus removal Moncton” (Nov 30, 2026) |
 | **Geeks Unlimited** | geeksunlimited.ca | Since 2005; Moncton office (96 Norwood Ave) |
 | **PC On-Site Services** | — | Owner-operated since 2010; on-site focus |
 
@@ -80,5 +80,6 @@ Examples:
 1. **GSC reindex + trust signals** — unique server SEO deployed 2026-11-16; next wins are reviews, street address, and blog vs BeckTek/Southampton
 2. **Managed IT SERP recovery** — NetAdmins/Tower IT/BeckTek lead “managed IT services Moncton”; `/services` title refreshed Nov 23 — **GSC reindex + FAQ/testimonials still needed**
 3. **Blog launch** — BeckTek publishes 2–4 Moncton posts/month; PCM has zero indexed blog content
+6. **Virus SERP** — PCM `/services/virus-malware-removal` reached ~#4; Unison/BJW still lead — defend with internal links
 4. **Social proof** — Add 2–3 client quotes to homepage; request Google Business reviews
 5. **Computer repair SERP** — Page in sitemap with unique SEO; needs backlinks/internal links + blog content vs digiBandit
